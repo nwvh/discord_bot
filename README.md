@@ -2,6 +2,9 @@
 
 A Discord bot that bridges to a **FiveM anticheat resource**, allowing server moderators to manage bans directly from Discord — no need to be in-game or use the server console.
 
+<img width="609" height="998" alt="image" src="https://github.com/user-attachments/assets/1a5a445c-33f9-4466-a6db-fbaead012361" />
+
+
 ## Features
 
 | Command | Description | Permission |
