@@ -1,14 +1,13 @@
 {
-  "name": "wx_blacklist-ts",
+  "name": "wxac_discord_bot",
   "version": "1.0.0",
-  "description": "Simple discord blacklisting bot, rewritten in Typescript",
-  "main": "index.js",
+  "description": "Discord bot for interacting with WX AntiCheat",
+  "main": "src/Bot.ts",
   "scripts": {
-    "start": "ts-node src/Bot.ts",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "ts-node src/Bot.ts"
   },
   "author": "wx",
-  "license": "ISC",
+  "license": "GPL-3.0-only",
   "dependencies": {
     "discord.js": "^14.14.1",
     "dotenv": "^17.4.2"
