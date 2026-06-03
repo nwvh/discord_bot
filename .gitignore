@@ -1,5 +1,13 @@
-# dependencies (bun install)
+# dependencies
 node_modules
+
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
 
 # output
 out
